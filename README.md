@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi there! I'm Emre Aydinoglu 👋
 
-<!--
-**EmreAydinoglu/EmreAydinoglu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Computer Engineering Student @ [Haliç Üniversitesi]**
+💻 **42 Türkiye Piscine Participant**
 
-Here are some ideas to get you started:
+I'm a Computer Engineering student passionate about **Systems Programming (C/C++)**, **Embedded Systems** and **Algorithms**. I enjoy deep diving into low-level concepts and memory management.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack
+* **Core:** C, C++, Java, Python
+* **Tools:** Git, Linux/Unix Shell, VS Code
+* **Prototyping:** Flutter (Basic)
+
+---
+
+### 📈 Current Focus
+* 🧠 Deep diving into **Low-level memory management** at 42 Türkiye.
+* ⚡ Building a custom **Data Structures Library** in C++ & Java.
+* 📱 Explored Mobile Development by building a **Habit Tracking Prototype**.
+
+[LinkedIn Profile](https://www.linkedin.com/in/emre-aydınoğlu-a71309316)
