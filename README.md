@@ -1,6 +1,6 @@
 ### Hi there! I'm Emre Aydinoglu 👋
 
-🚀 **Computer Engineering Student @ [Haliç Üniversitesi]**
+🚀 **Computer Engineering Student @ Haliç Üniversitesi**
 💻 **42 Türkiye Piscine Participant**
 
 I'm a Computer Engineering student passionate about **Systems Programming (C/C++)**, **Embedded Systems** and **Algorithms**. I enjoy deep diving into low-level concepts and memory management.
